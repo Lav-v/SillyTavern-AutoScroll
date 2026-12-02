@@ -20,3 +20,5 @@
 - 测试酒馆版本：1.19.0
 - 测试酒馆助手版本：4.12.2
 ```
+
+<img width="121" height="1125" alt="1000079159" src="https://github.com/user-attachments/assets/7a483a9b-bbd7-44ca-aaa2-b9aa5b6dbf04" />
