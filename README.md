@@ -21,4 +21,5 @@
 - 测试酒馆助手版本：4.12.2
 ```
 
-<img width="121" height="1125" alt="1000079159" src="https://github.com/user-attachments/assets/7a483a9b-bbd7-44ca-aaa2-b9aa5b6dbf04" />
+<img width="121" height="1125" alt="1000079159" src="https://github.com/user-attachments/assets/7a483a9b-bbd7-44ca-aaa2-b9aa5b6dbf04" /> <img width="83" height="1268" alt="1000079181" src="https://github.com/user-attachments/assets/78db03d7-b2fa-4f4c-b891-9f5ade8a6cd8" />
+
